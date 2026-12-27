@@ -445,3 +445,20 @@ footer a:focus-visible {
         align-items: flex-start;
     }
 }
+pied-bas{
+    widht:100%;
+    clear:both;
+    display:flex;
+    justify:space-between;
+    flex-wrap:wrap;
+    border-top:1px solid # White;
+    margin-top:40px;
+    padding-top:16px;
+}
+  pied-bas p{
+      margin:0;
+}
+pied-bas button envoyer{
+    color: yellow
+}
+    
