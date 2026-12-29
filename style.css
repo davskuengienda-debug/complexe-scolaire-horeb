@@ -145,10 +145,6 @@ nav a:focus-visible {
 }
 .cartes{border:1px; solid#ddd; border-radius:8px;padding:20px
 }
-.cartes h3{color:#555;font-size:14px;margin-bottom:8px;font-size:16px
-}
-.cartes p{font-size:14px; line-height:1.5; color#444
-}
 .petit-titre {
     color: #F2B705;
     font-size: 13px;
@@ -182,14 +178,7 @@ nav a:focus-visible {
     font-size:14px;
     margin-bottom:16px
 }
-.apropos -droite h3 {
-    color:#063D2A;
-    font-size:16px;
-margin:20px 0 6px    
-}
-.apropos -droite h3:first-child {
-    margin-top:0  
-}
+
 .photos {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -225,15 +214,9 @@ footer a:focus-visible {
     text-decoration: underline;
 }
 
-.foorter-colonnes{max-widht:1100px;margin:auto;display:grid;grid-template:repeat(3,1fr);gap:30px}
 .foorter h3{color:#F5C400;margin-bottom:10px;font-size:15px}
 .foorter p{font-size:14px;line-height:1.5;}
 
-.copyright{
-    max-widht:1100px;margin:35px auto 0; padding-top:16px; border-top:1px solid(255,255,255,2);font-size:13px
-}
-        @media{max-widht:768px
-}
             
 .formulaire {
     max-width: 720px;
@@ -281,7 +264,6 @@ footer a:focus-visible {
     font-size: 13px;
 }
 
-@media (max-width: 760px) {
     .barre-haut {
         flex-wrap: wrap;
         justify-content: center;
@@ -401,11 +383,6 @@ footer a:focus-visible {
     }
 }
 
-@media (max-width: 440px) {
-    .barre-haut {
-        gap: 4px 12px;
-        padding: 8px 12px;
-    }
 
     .barre-haut p {
         max-width: 100%;
@@ -439,21 +416,5 @@ footer a:focus-visible {
         flex-direction: column;
         align-items: flex-start;
     }
-}
-pied-bas{
-    widht:100%;
-    clear:both;
-    display:flex;
-    justify:space-between;
-    flex-wrap:wrap;
-    border-top:1px solid # White;
-    margin-top:40px;
-    padding-top:16px;
-}
-  pied-bas p{
-      margin:0;
-}
-pied-bas button envoyer{
-    color: yellow
-}
+
     
