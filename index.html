@@ -3,90 +3,166 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <link rel="stylesheet" href="style.css">
-    <title>COMPLEXE SCOLAIRE HOREB</title>
+    <link rel="stylesheet" href="style.css">
+    <title>Complexe Scolaire HOREB</title>
 </head>
 <body>
-    <div class="barre-haut">
-        <img src="Images/logo.jpg.jpg" alt="">
-    <p>Complexe Scolaire HOREB</p>
-   <nav>
-       <a href="#">Accueil</a>
-       <a href="#services">Services</a>
-       <a href="#apropos">A propos</a>
-       <a href="#contact">Contact</a>
-        <a href="inscription.html" class="bouton">S'INSCRIRE</a>
-   </nav>
-    </div>
-    <header>
+    <header class="site-header">
+        <div class="brand">
+            <img src="Images/logo.jpg" alt="Logo Complexe Scolaire HOREB">
+            <span>Complexe Scolaire <strong>HOREB</strong></span>
+        </div>
+
         <input type="checkbox" id="menu-toggle" class="menu-toggle">
         <label for="menu-toggle" class="menu-icon" aria-label="Ouvrir ou fermer le menu">
             <span></span><span></span><span></span>
         </label>
-       
-   </header>
-   <section class="banniere">
-   
-    <h1>Bienvenue au <br>Complexe Scolaire <br> <span>HOREB</span></h1>
-    <a href="inscription.html" class="bouton-jaune">S'INSCRIRE MAINTENANT</a>
-    <a href="#apropos"class="bouton-blanc">EN SAVOIR PLUS</a>
-    <p class="campus">Notre Campus - Matadi</p>
-    </section>
-    <section class="services">
-        <h2>Nos services</h2>
-        <div><h3>INTERNAT</h3><P>Un cadre de vie sécurisé et encadré pour nos pensionnaires.</P></div>
-        <div><h3>ENSEIGNENTS QUALIFIERS</h3><P>Une equipe pédagogique experimentée et devouée.</P></div>
-        <div><h3>BIBLIOTHEQUE</h3><P>Un espace de lecture et de recherche pour réussir.</P></div>
-        <div><h3>CANTINE</h3><P>Des repas équilibrés et variés chaque jour.</P></div>
-        <div><h3>INFIRMERIE</h3><P>Une suivi de santé attentif pour tous les élèves.</P></div>
-        <div><h3>BUS SCOLAIRE</h3><P>Un transport sûr et pontuel pour vos enfants.</P></div>
-            
- 
 
-        <section="apropos">
-            <div>
-            <h2>Un cadre d'excellence <br>à Matadi</h2>
-            <p>HOREB ouvre ses portes les 05 septembre 2016. Ecole bilingue Francaise-Anglaise. L'établissement est l'oeuvre de l'ingeniéur et opérateur économique RAPPY KALULU MANGOMBE,ancien enseignant du secteur primaire,secondaire et technique,qui souhaitaite contribuer au redressement du système éducatif congolais.</p>
-        <img src="Images/IMG-20261221-WA0038.jpg" alt="Élèves du Complexe Scolaire HOREB">
-            <h1>VOCATION BILINGUE</h1><br><p>Dès sa création, l'école s'est positionnée comme la première institution bilingue(française-angalise) de la province du Kongo-Central.</P>
-            <h1>IMPILATIONS</h1><br><p>Le complexe est implanté sur un site unique situé n°14 Av. Seke Ngedi, dans le quartier de Kikanda (Commune de Matadi),en face du poste haute tension de la SNEL.</p>
-            <h1>PERFORMANCES</h1><br><p>Dès sa première participation aux Examens d'Etat lors de l'année scolaire 2019-2020 (marquée par la pandémie de covid 19),l'école s'est distinguée par ses taux de réussite,confirmant ensuite sa réputation avec des parcours sans faute,notamment lors de l'edition 2024 </P>
-        </div>
-        </section> 
-                <section>
-                <h2>Heures de cours</h2>
-                <table>
-                <tr><td>Maternelle</td><td>08h30 - 13h30</td></tr>
-                <tr><td>Primaire, secondaire et humanités</td><td>07h30 - 14h30</td></tr>
-                
-        <section id=galerie>
-            <img src="Images/IMG-20261221-WA0036.jpg" alt="">
-            <img src="Images/IMG-20261221-WA0035.jpg" alt="">
-            <img src="Images/IMG-20261221-WA0034.jpg" alt="">
-            <img src="Images/IMG-20261221-WA0033.jpg" alt="">
-        </div>
-    </section>
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#services">Services</a>
+            <a href="#apropos">À propos</a>
+            <a href="#contact">Contact</a>
+            <a href="inscription.html" class="bouton">S'inscrire</a>
+        </nav>
+    </header>
 
-        
-</section>
-        <footer>
-            
-            <section id="inscription" class="inscription">
-    <h2>Inscrire votre enfant</h2>
-    <p>Contactez l'école pour les inscription et les informations pratiques.</p>
-    <div class="hero-bouton">
-        <a class="bouton-jaune"href="tel:+24300000000">Appeler l'école</a>
-        <a class="bouton-blanc"hrer="horebschoolmatadi@gmail.com">Ecrire un e-mail</a>
-    </div>
-          <h3>NOS CONTACTS</h3>
-                <div><h3>Adresse</h3><p>N°14, av.Seke Ngedi, quartier Kinkanda<br>Matadi, Kongo Central<br>République démocratique du Congo</p></div>
-                <div><h3>Téléphone</h3><p>+243 000000000</p></div>
-                <div><h3>E-mail</h3><p>horebschoolmatadi@gmail.com</p></div>
+    <main>
+        <section id="accueil" class="banniere">
+            <div class="banniere-contenu">
+                <h1>Bienvenue au Complexe Scolaire <span>HOREB</span></h1>
+                <p>École bilingue français-anglais à Matadi, en République démocratique du Congo.</p>
+                <div class="hero-actions">
+                    <a href="inscription.html" class="bouton-jaune">S'inscrire maintenant</a>
+                    <a href="#apropos" class="bouton-blanc">En savoir plus</a>
+                </div>
             </div>
-            <p class="copyright">2026 Complexe Scolaire HOREB - Matadi</p>
-        </footer>
-        
-                
+        </section>
+
+        <section id="services" class="services-section">
+            <h2>Nos services</h2>
+            <div class="services-grille">
+                <article class="carte-service">
+                    <h3>Internat</h3>
+                    <p>Un cadre de vie sécurisé et encadré pour nos pensionnaires.</p>
+                </article>
+                <article class="carte-service">
+                    <h3>Enseignants qualifiés</h3>
+                    <p>Une équipe pédagogique expérimentée et dévouée.</p>
+                </article>
+                <article class="carte-service">
+                    <h3>Bibliothèque</h3>
+                    <p>Un espace de lecture et de recherche pour réussir.</p>
+                </article>
+                <article class="carte-service">
+                    <h3>Cantine</h3>
+                    <p>Des repas équilibrés et variés chaque jour.</p>
+                </article>
+                <article class="carte-service">
+                    <h3>Infirmerie</h3>
+                    <p>Un suivi de santé attentif pour tous les élèves.</p>
+                </article>
+                <article class="carte-service">
+                    <h3>Bus scolaire</h3>
+                    <p>Un transport sûr et ponctuel pour vos enfants.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="apropos" class="apropos-section">
+            <div class="apropos-grid">
+                <div class="apropos-principal">
+                    <h2>Un cadre d'excellence à Matadi</h2>
+                    <p>
+                        HOREB a ouvert ses portes le 5 septembre 2016. L'établissement est l'œuvre de l'ingénieur
+                        et opérateur économique Rappy Kalulu Mangombe, ancien enseignant du secteur primaire,
+                        secondaire et technique, qui souhaitait contribuer au redressement du système éducatif
+                        congolais.
+                    </p>
+                    <img src="Images/IMG-20261221-WA0038.jpg" alt="Élèves du Complexe Scolaire HOREB">
+                </div>
+
+                <div class="apropos-blocs">
+                    <article class="bloc-info">
+                        <h3>Vocation bilingue</h3>
+                        <p>
+                            Dès sa création, l'école s'est positionnée comme la première institution bilingue
+                            (français-anglais) de la province du Kongo-Central.
+                        </p>
+                    </article>
+                    <article class="bloc-info">
+                        <h3>Implantation</h3>
+                        <p>
+                            Le complexe est implanté sur un site unique au n° 14, av. Seke Ngedi, dans le quartier
+                            de Kikanda (commune de Matadi), en face du poste haute tension de la SNEL.
+                        </p>
+                    </article>
+                    <article class="bloc-info">
+                        <h3>Performances</h3>
+                        <p>
+                            Dès sa première participation aux Examens d'État lors de l'année scolaire 2019-2020
+                            (marquée par la pandémie de Covid-19), l'école s'est distinguée par ses taux de réussite,
+                            confirmant ensuite sa réputation avec des parcours sans faute, notamment lors de l'édition 2024.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="horaires-section">
+            <h2>Heures de cours</h2>
+            <p class="sous-titre">Du lundi au vendredi</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Niveau</th>
+                        <th>Horaire</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Maternelle</td>
+                        <td>08h30 - 13h30</td>
+                    </tr>
+                    <tr>
+                        <td>Primaire, secondaire et humanités</td>
+                        <td>07h30 - 14h30</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="cta-inscription">
+            <h2>Inscrire votre enfant</h2>
+            <p>Contactez l'école par téléphone ou par e-mail pour vous renseigner sur les inscriptions.</p>
+            <div class="hero-actions">
+                <a class="bouton-jaune" href="tel:+243993392691">Appeler l'école</a>
+                <a class="bouton-blanc" href="mailto:horebschoolmatadi@gmail.com">Écrire un e-mail</a>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="footer-vert">
+        <div class="footer-grid">
+            <div>
+                <h3>Adresse</h3>
+                <p>N° 14, av. Seke Ngedi, quartier Kikanda<br>Matadi, Kongo-Central, RDC</p>
+            </div>
+            <div>
+                <h3>Téléphone</h3>
+                <p>
+                    <a href="tel:+243993392691">+243 993 392 691</a><br>
+                    <a href="tel:+243817351734">+243 817 351 734</a><br>
+                    <a href="tel:+243843026484">+243 843 026 484</a>
+                </p>
+            </div>
+            <div>
+                <h3>E-mail</h3>
+                <p><a href="mailto:horebschoolmatadi@gmail.com">horebschoolmatadi@gmail.com</a></p>
+            </div>
+        </div>
+        <p class="copyright">© 2026 Complexe Scolaire HOREB - Matadi</p>
+    </footer>
 </body>
 </html>
             
