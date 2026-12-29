@@ -34,7 +34,11 @@ body {
     object-fit: cover;
     border-radius: 50%;
 }
-
+.barre-haut logo{widht:44px;
+}
+                 .logo{widht:90px;
+}
+                       
 header {
     position: relative;
     display: flex;
@@ -134,17 +138,21 @@ nav a:focus-visible {
 
 .services {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 15px;
     margin: -30px 40px 0;
     padding: 30px;
     border-radius: 10px;
     background-color: white;
 }
-.cartes{display:grid;grid-template-columuns:repeat(3,1fr);gap16px
+    .services div{ widht:30px;
+                   border:1px solid#ddd;
+                   padding:15px;
+                   border-radius:10px;
 }
-.cartes{border:1px; solid#ddd; border-radius:8px;padding:20px
+                   .avantages h3{color:#8BC34A;
+                                 margin:0;
 }
+
 .petit-titre {
     color: #F2B705;
     font-size: 13px;
@@ -155,11 +163,11 @@ nav a:focus-visible {
     padding: 50px;
     background-color: #F8F8F8;
     text-align: center;
+    border:1px solid#ddd
 }
 
 .apropos {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
     align-items: start;
     gap: 30px;
     text-align: left;
@@ -170,6 +178,7 @@ nav a:focus-visible {
     max-height: 440px;
     object-fit: cover;
     border-radius: 8px;
+    border:1px solid#ddd;
 }
 
 .apropos p {
@@ -184,6 +193,7 @@ nav a:focus-visible {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 15px;
     margin-top: 25px;
+    border:1px solid#ddd
 }
 
 .photos img {
@@ -214,8 +224,7 @@ footer a:focus-visible {
     text-decoration: underline;
 }
 
-.foorter h3{color:#F5C400;margin-bottom:10px;font-size:15px}
-.foorter p{font-size:14px;line-height:1.5;}
+
 
             
 .formulaire {
