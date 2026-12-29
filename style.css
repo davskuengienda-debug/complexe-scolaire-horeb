@@ -19,7 +19,7 @@ body {
     align-items: center;
     gap: 16px;
     padding: 6px 20px;
-    background-color: #0A5C36;
+    background-color: white;
     color: white;
     font-size: 12px;
 }
@@ -132,7 +132,7 @@ nav a:focus-visible {
     text-align: right;
 }
 
-.avantages {
+.services {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 15px;
@@ -142,21 +142,21 @@ nav a:focus-visible {
     background-color: white;
 }
 
-.avantages div {
+.services div {
     min-width: 0;
     padding: 15px;
     border: 1px solid #ddd;
     border-radius: 10px;
 }
 
-.avantages h3 {
+.services h3 {
     margin: 0;
     color: #D9E8C8;
     font-size: 32px;
     text-align: right;
 }
 
-.avantages h4 {
+.services h4 {
     margin: 5px 0;
     color: #0A2A5A;
 }
@@ -198,6 +198,13 @@ nav a:focus-visible {
     color: blue;
     font-size: 20px;
 }
+.aprops-droite h2{
+    color: bleu;
+    margin: 18px 6px;
+}
+    .aprops-droite h2: first-child{
+   margin-top:0;
+}
 .photos {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -222,13 +229,6 @@ footer {
     color: white;
 }
 
-footer img {
-    width: 80px;
-    height: 80px;
-    object-fit: cover;
-    border-radius: 50%;
-}
-
 footer a {
     color: white;
     font-size: 13px;
@@ -240,6 +240,12 @@ footer a:focus-visible {
     text-decoration: underline;
 }
 
+.foorter-colonnes{max-widht:1100px;margin:auto;display:grid;grid-template:repeat(3,1fr);gap:30px}
+
+.copyright{
+    max-widht:1100px;margin:35px auto 0; padding-top:16px; border-top:1px solid(255,255,255,2);font-size:13px
+}
+        
 .formulaire {
     max-width: 720px;
     margin: 30px auto;
