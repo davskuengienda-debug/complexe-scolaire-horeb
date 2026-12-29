@@ -141,26 +141,14 @@ nav a:focus-visible {
     border-radius: 10px;
     background-color: white;
 }
-
-.services div {
-    min-width: 0;
-    padding: 15px;
-    border: 1px solid #ddd;
-    border-radius: 10px;
+.cartes{display:grid;grid-template-columuns:repeat(3,1fr);gap16px
 }
-
-.services h3 {
-    margin: 0;
-    color: #D9E8C8;
-    font-size: 32px;
-    text-align: right;
+.cartes{border:1px; solid#ddd; border-radius:8px;padding:20px
 }
-
-.services h4 {
-    margin: 5px 0;
-    color: #0A2A5A;
+.cartes h3{color:#555;font-size:14px;margin-bottom:8px;font-size:16px
 }
-
+.cartes p{font-size:14px; line-height:1.5; color#444
+}
 .petit-titre {
     color: #F2B705;
     font-size: 13px;
@@ -185,25 +173,22 @@ nav a:focus-visible {
     width: 100%;
     max-height: 440px;
     object-fit: cover;
-    border-radius: 12px;
+    border-radius: 8px;
 }
 
-.apropos h1 {
-    margin: 0;
-    color: blue;
-    font-size: 20px;
+.apropos p {
+    line-height:1.6;
+    color:#444;
+    font-size:14px;
+    margin-bottom:16px
 }
-.apropos h2 {
-    margin: 0;
-    color: blue;
-    font-size: 20px;
+.apropos -droite h3 {
+    color:#063D2A;
+    font-size:16px;
+margin:20px 0 6px    
 }
-.aprops-droite h2{
-    color: bleu;
-    margin: 18px 6px;
-}
-    .aprops-droite h2: first-child{
-   margin-top:0;
+.apropos -droite h3:first-child {
+    margin-top:0  
 }
 .photos {
     display: grid;
@@ -241,11 +226,15 @@ footer a:focus-visible {
 }
 
 .foorter-colonnes{max-widht:1100px;margin:auto;display:grid;grid-template:repeat(3,1fr);gap:30px}
+.foorter h3{color:#F5C400;margin-bottom:10px;font-size:15px}
+.foorter p{font-size:14px;line-height:1.5;}
 
 .copyright{
     max-widht:1100px;margin:35px auto 0; padding-top:16px; border-top:1px solid(255,255,255,2);font-size:13px
 }
-        
+        @media{max-widht:768px
+}
+            
 .formulaire {
     max-width: 720px;
     margin: 30px auto;
@@ -380,7 +369,7 @@ footer a:focus-visible {
         font-size: clamp(32px, 9vw, 44px);
     }
 
-    .avantages {
+    .services {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         margin-right: 16px;
         margin-left: 16px;
@@ -434,7 +423,7 @@ footer a:focus-visible {
         text-align: center;
     }
 
-    .avantages {
+    .services {
         grid-template-columns: 1fr;
     }
 
