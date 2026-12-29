@@ -4,111 +4,116 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <title>INSCRIPTION</title>
+    <title>Inscription - Complexe Scolaire HOREB</title>
 </head>
 <body>
-<div class="barre-haut">
-    <p>Bienvenue au Complexe Scolaire HOREB - Matadi, RDC</p>
-    <p>+243 993392691 <br> +243 817351734 <br> +243 843026484/ contact@cshoreb-matadi.cd</p>
-</div>
-<header>
-    <img src="Images/logo.jpg.jpg" alt="">
-    <input type="checkbox" id="menu-toggle" class="menu-toggle">
-    <label for="menu-toggle" class="menu-icon" aria-label="Ouvrir ou fermer le menu">
-        <span></span><span></span><span></span>
-    </label>
-    <nav>
-        <a href="index.html">ACCUEIL</a>
-        <a href="index.html#apropos">A PROPOS</a>
-    </nav>
-  
-</header>
-<section class="formulaire">
-    <form>
-        <label>Nom de l'élève</label><br>
-        <input type="text" placeholder="Ex: kalulu jean" required> <br> <br>
-
-        <label>Post-nom de l'élève</label> <br>
-        <input type="text" placeholder="Ex: kabongo" required> <br> <br>
-
-        <label>Prénom de l'élève</label><br>
-        <input type="text" placeholder="Ex: grace" required> <br> <br>
-        <label>Date de naissance</label><br>
-<input type="date"> <br> <br> 
-           <label>Classe demandée</label><br>   
-        <select required> <br>
-            <option value="">Choisissez la classe</option>
-        <option>1ère Maternelle</option>
-            <option>2ème Maternelle</option>
-            <option>3ème Maternelle</option>
-            <option>1ère Primaire</option>
-            <option>2ème Primaire</option>
-            <option>3ème Primaire</option>
-            <option>4ème Primaire</option>
-            <option>5ème Primaire</option>
-            <option>6ème Primaire</option>
-            <option>7ème EB</option>
-            <option>8ème EB</option>
-            <option>1ère LITTEAIRE</option>
-            <option>2ème LITTEAIRE</option>
-            <option>3ème LITTEAIRE</option>
-            <option>4ème LITTEAIRE</option> 
-            <option>1ère SCIENTIFIQUE</option> 
-            <option>2ème SCIENTIFIQUE</option> 
-            <option>3ème SCIENTIFIQUE</option> 
-            <option>4ème SCIENTIFIQUE</option> 
-            <option>1ère COMM & GESTION</option> 
-            <option>2ème COMM & GESTION</option> 
-            <option>3ème COMM & GESTION</option> 
-            <option>4ème COMM & GESTION</option> 
-             <option>1ère ELECTRICITE</option> 
-            <option>2ème ELECTRICITE</option> 
-            <option>3ème ELECTRICITE</option> 
-            <option>4ème ELECTRICITE</option>  
-            <option>1ère ELECTRONIQUE</option> 
-            <option>2ème ELECTRONIQUE</option> 
-            <option>3ème ELECTRONIQUE</option> 
-            <option>4ème ELECTRONIQUE</option> 
-             <option>1ère PEDAGOGIE GENEREALE</option> 
-            <option>2ème PEDAGOGIE GENEREALE</option> 
-            <option>3ème PEDAGOGIE GENEREALE </option> 
-            <option>4ème PEDAGOGIE GENEREALE</option> 
-        </select> <br> <br>
-
-        <label>Nom du parent:</label><br>
-        <input type="text"placeholder=Ex : papa kalulu> <br><br>
-        <label>Téléphone:</label><br>
-        <input type="text"placeholder= Ex : 0812345678> <br><br>
-        <button type="submit">ENVOYER MA DEMANDE</button>
-            <p class="petite-note">En envoyant, vous acceptez d'être contacté par HOREB Matadi.</p>
-    </form>
-    </section>
-                <footer>
-        <div>
-    <img src="Images/logo.jpg.jpg" alt="HOREB MATADI">
+    <header class="site-header">
+        <div class="brand">
+            <img src="Images/logo.jpg" alt="Logo Complexe Scolaire HOREB">
+            <span>Complexe Scolaire <strong>HOREB</strong></span>
         </div>
-        <div>
-            <h4>LIENS RAPIDES</h4>
-       <p><a href="index.html">Accueil</a><br><br><a href="apropos.html">A propos</a><br><a href="#">Actualités</a><br></p>
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="menu-icon" aria-label="Ouvrir ou fermer le menu">
+            <span></span><span></span><span></span>
+        </label>
+
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="index.html#services">Services</a>
+            <a href="index.html#apropos">À propos</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="formulaire">
+            <h1>Demande d'inscription</h1>
+            <form>
+                <label for="nom">Nom de l'élève</label>
+                <input id="nom" type="text" placeholder="Ex. : Kalulu" required>
+
+                <label for="postnom">Post-nom de l'élève</label>
+                <input id="postnom" type="text" placeholder="Ex. : Kabongo" required>
+
+                <label for="prenom">Prénom de l'élève</label>
+                <input id="prenom" type="text" placeholder="Ex. : Grâce" required>
+
+                <label for="naissance">Date de naissance</label>
+                <input id="naissance" type="date">
+
+                <label for="classe">Classe demandée</label>
+                <select id="classe" required>
+                    <option value="">Choisissez la classe</option>
+                    <option>1ère Maternelle</option>
+                    <option>2ème Maternelle</option>
+                    <option>3ème Maternelle</option>
+                    <option>1ère Primaire</option>
+                    <option>2ème Primaire</option>
+                    <option>3ème Primaire</option>
+                    <option>4ème Primaire</option>
+                    <option>5ème Primaire</option>
+                    <option>6ème Primaire</option>
+                    <option>7ème EB</option>
+                    <option>8ème EB</option>
+                    <option>1ère Littéraire</option>
+                    <option>2ème Littéraire</option>
+                    <option>3ème Littéraire</option>
+                    <option>4ème Littéraire</option>
+                    <option>1ère Scientifique</option>
+                    <option>2ème Scientifique</option>
+                    <option>3ème Scientifique</option>
+                    <option>4ème Scientifique</option>
+                    <option>1ère Comm. &amp; Gestion</option>
+                    <option>2ème Comm. &amp; Gestion</option>
+                    <option>3ème Comm. &amp; Gestion</option>
+                    <option>4ème Comm. &amp; Gestion</option>
+                    <option>1ère Électricité</option>
+                    <option>2ème Électricité</option>
+                    <option>3ème Électricité</option>
+                    <option>4ème Électricité</option>
+                    <option>1ère Électronique</option>
+                    <option>2ème Électronique</option>
+                    <option>3ème Électronique</option>
+                    <option>4ème Électronique</option>
+                    <option>1ère Pédagogie générale</option>
+                    <option>2ème Pédagogie générale</option>
+                    <option>3ème Pédagogie générale</option>
+                    <option>4ème Pédagogie générale</option>
+                </select>
+
+                <label for="parent">Nom du parent</label>
+                <input id="parent" type="text" placeholder="Ex. : Papa Kalulu" required>
+
+                <label for="telephone">Téléphone</label>
+                <input id="telephone" type="tel" placeholder="Ex. : +243 812 345 678" required>
+
+                <button type="submit">Envoyer ma demande</button>
+                <p class="petite-note">En envoyant, vous acceptez d'être contacté par HOREB Matadi.</p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer-vert">
+        <div class="footer-grid">
+            <div>
+                <h3>Adresse</h3>
+                <p>N° 14, av. Seke Ngedi, quartier Kikanda<br>Matadi, Kongo-Central, RDC</p>
+            </div>
+            <div>
+                <h3>Téléphone</h3>
+                <p>
+                    <a href="tel:+243993392691">+243 993 392 691</a><br>
+                    <a href="tel:+243817351734">+243 817 351 734</a><br>
+                    <a href="tel:+243843026484">+243 843 026 484</a>
+                </p>
+            </div>
+            <div>
+                <h3>E-mail</h3>
+                <p><a href="mailto:horebschoolmatadi@gmail.com">horebschoolmatadi@gmail.com</a></p>
+            </div>
         </div>
-        <div>
-        <h3>NOS CONTACTS</h3>
-        <p>Matadi, Kongo-Central, RDC<br>+ 243 843026484 <br>+ 243 817351734<br>+ 243 993392691</p>
-            </div>
-        <div>
-        <h3>NEWS LETTER</h3>
-        <p>Recevez nos actualités et annonces</p> <br><input type="email" placeholder="Votre email" required> <br><button type="submit">ENVOYER</button> 
-            </div>
-                    <div class="peid-bas"><br> 
-        <p>2026 Complexe Scolaire HOREB - Matadi. Tous droit réservés&nbsp;&nbsp;&nbsp;&nbspConfidentialités/ Conditions/ Mentions légales</p>
-                    </div>        
-        
-            
+        <p class="copyright">© 2026 Complexe Scolaire HOREB - Matadi</p>
     </footer>
-   
-
-
-
-        
 </body>
 </html>
